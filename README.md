@@ -26,15 +26,11 @@ TaskMaster is a premium, high-performance To-Do application built with Flutter, 
 - **Theme System:** Centralized design system with scalable spacing, radii, and typography.
 - **Architecture:** Feature-based Clean Architecture for better maintainability and testability.
 
-## 📸 Screenshots
-
-*(Add your screenshots here to make your portfolio pop!)*
-
 ## 📦 How to Run
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/taskmaster-flutter.git
+   git clone https://github.com/elshamymohammed79-ops/todo_app.git
    ```
 2. **Install dependencies:**
    ```bash
@@ -49,7 +45,6 @@ TaskMaster is a premium, high-performance To-Do application built with Flutter, 
 
 **[Mohamed El-Shamy]**
 - LinkedIn: [https://www.linkedin.com/in/mohamed-el-shamyy/]
-- Portfolio: [Your Portfolio Link]
 - GitHub: [https://github.com/elshamymohammed79-ops]
 
 ---
