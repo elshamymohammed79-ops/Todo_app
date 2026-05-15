@@ -1,0 +1,111 @@
+{
+  "app_name": "خبر",
+
+  "onboarding": {
+    "get_started": "ابدأ الآن",
+    "explore": "استكشف ←",
+    "headline": "احصل على آخر الأخبار\nوالتحديثات",
+    "subtitle": "من السياسة إلى الترفيه: مصدرك الشامل لآخر الأخبار والتطورات حول العالم في متناول يدك."
+  },
+
+  "nav": {
+    "home": "الرئيسية",
+    "explore": "استكشف",
+    "bookmark": "المفضلة",
+    "weather": "الطقس"
+  },
+
+  "home": {
+    "good_morning": "صباح الخير،",
+    "good_afternoon": "مساء الخير،",
+    "good_evening": "مساء النور،",
+    "most_popular": "الأكثر شيوعاً",
+    "see_more": "عرض المزيد",
+    "breaking_news": "أخبار عاجلة",
+    "recommended": "مقترح لك"
+  },
+
+  "explore": {
+    "title": "استكشف",
+    "categories": {
+      "travel": "سفر",
+      "technology": "تكنولوجيا",
+      "business": "أعمال",
+      "science": "علوم",
+      "health": "صحة",
+      "sports": "رياضة",
+      "entertainment": "ترفيه"
+    }
+  },
+
+  "search": {
+    "hint": "ابحث عن مقالات...",
+    "results_title": "نتائج البحث",
+    "no_results": "لا توجد نتائج لـ",
+    "try_different": "جرّب كلمات مختلفة",
+    "filter": {
+      "all": "الكل"
+    }
+  },
+
+  "bookmark": {
+    "title": "المفضلة",
+    "empty_title": "لا توجد مقالات محفوظة",
+    "empty_subtitle": "المقالات التي تحفظها ستظهر هنا",
+    "delete_confirm": "هل تريد حذف هذا العنصر؟",
+    "yes_delete": "نعم، احذف",
+    "no": "لا",
+    "added": "تمت إضافة المقال للمفضلة",
+    "removed": "تمت إزالة المقال من المفضلة"
+  },
+
+  "article": {
+    "read_more": "اقرأ المقال كاملاً",
+    "share": "مشاركة",
+    "bookmark": "حفظ",
+    "by": "بقلم",
+    "published": "نُشر"
+  },
+
+  "weather": {
+    "title": "الطقس",
+    "feels_like": "يبدو كأنه",
+    "fahrenheit": "فهرنهايت",
+    "pressure": "الضغط الجوي",
+    "uv_index": "مؤشر الأشعة",
+    "humidity": "الرطوبة",
+    "wind_speed": "سرعة الرياح",
+    "change_location": "تغيير الموقع",
+    "enter_city": "أدخل المدينة",
+    "city_hint": "مثال: القاهرة",
+    "search": "بحث",
+    "clear_sky": "سماء صافية",
+    "conditions": {
+      "clear": "صافٍ",
+      "clouds": "غائم",
+      "rain": "ممطر",
+      "snow": "ثلجي",
+      "thunderstorm": "عاصفة رعدية",
+      "drizzle": "رذاذ",
+      "mist": "ضبابي"
+    }
+  },
+
+  "map": {
+    "title": "الخريطة",
+    "get_started": "ابدأ الآن",
+    "your_location": "موقعك الحالي"
+  },
+
+  "common": {
+    "retry": "إعادة المحاولة",
+    "cancel": "إلغاء",
+    "ok": "موافق",
+    "error": "حدث خطأ ما",
+    "loading": "جاري التحميل...",
+    "no_internet": "لا يوجد اتصال بالإنترنت",
+    "by": "بواسطة",
+    "unknown": "غير معروف",
+    "min_read": "دقيقة للقراءة"
+  }
+}

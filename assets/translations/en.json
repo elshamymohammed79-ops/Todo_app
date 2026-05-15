@@ -1,0 +1,111 @@
+{
+  "app_name": "Khabr",
+
+  "onboarding": {
+    "get_started": "Get Started",
+    "explore": "Explore →",
+    "headline": "Get The Latest News\nAnd Updates",
+    "subtitle": "From Politics to Entertainment: Your One-Stop Source for Comprehensive Coverage of the Latest News and Developments Across the Globe."
+  },
+
+  "nav": {
+    "home": "Home",
+    "explore": "Explore",
+    "bookmark": "Bookmark",
+    "weather": "Weather"
+  },
+
+  "home": {
+    "good_morning": "Good Morning,",
+    "good_afternoon": "Good Afternoon,",
+    "good_evening": "Good Evening,",
+    "most_popular": "Most Popular",
+    "see_more": "See More",
+    "breaking_news": "Breaking News",
+    "recommended": "Recommended"
+  },
+
+  "explore": {
+    "title": "Explore",
+    "categories": {
+      "travel": "Travel",
+      "technology": "Technology",
+      "business": "Business",
+      "science": "Science",
+      "health": "Health",
+      "sports": "Sports",
+      "entertainment": "Entertainment"
+    }
+  },
+
+  "search": {
+    "hint": "Search articles...",
+    "results_title": "Search results",
+    "no_results": "No results found for",
+    "try_different": "Try different keywords",
+    "filter": {
+      "all": "All"
+    }
+  },
+
+  "bookmark": {
+    "title": "Bookmark",
+    "empty_title": "No bookmarks yet",
+    "empty_subtitle": "Articles you save will appear here",
+    "delete_confirm": "Sure You want to delete this item?",
+    "yes_delete": "Yes, Delete",
+    "no": "No",
+    "added": "Article bookmarked",
+    "removed": "Bookmark removed"
+  },
+
+  "article": {
+    "read_more": "Read full article",
+    "share": "Share",
+    "bookmark": "Bookmark",
+    "by": "By",
+    "published": "Published"
+  },
+
+  "weather": {
+    "title": "Weather",
+    "feels_like": "Feels like",
+    "fahrenheit": "Fahrenheit",
+    "pressure": "Pressure",
+    "uv_index": "UV Index",
+    "humidity": "Humidity",
+    "wind_speed": "Wind Speed",
+    "change_location": "Change Location",
+    "enter_city": "Enter City",
+    "city_hint": "e.g. Cairo",
+    "search": "Search",
+    "clear_sky": "Clear Sky",
+    "conditions": {
+      "clear": "Clear",
+      "clouds": "Cloudy",
+      "rain": "Rainy",
+      "snow": "Snowy",
+      "thunderstorm": "Thunderstorm",
+      "drizzle": "Drizzle",
+      "mist": "Misty"
+    }
+  },
+
+  "map": {
+    "title": "Map",
+    "get_started": "Get Started",
+    "your_location": "Your Location"
+  },
+
+  "common": {
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "ok": "OK",
+    "error": "Something went wrong",
+    "loading": "Loading...",
+    "no_internet": "No internet connection",
+    "by": "by",
+    "unknown": "Unknown",
+    "min_read": "min read"
+  }
+}
