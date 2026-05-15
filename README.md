@@ -50,7 +50,7 @@ TaskMaster is a premium, high-performance To-Do application built with Flutter, 
 **[Mohamed El-Shamy]**
 - LinkedIn: [https://www.linkedin.com/in/mohamed-el-shamyy/]
 - Portfolio: [Your Portfolio Link]
-- GitHub: [Your GitHub Profile]
+- GitHub: [https://github.com/elshamymohammed79-ops]
 
 ---
 *Developed as a high-quality portfolio piece to demonstrate modern Flutter development expertise.*
